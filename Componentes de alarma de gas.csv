@@ -1,0 +1,7 @@
+﻿Name,Quantity,Component
+"U1",1," Arduino Uno R3"
+"PIEZOPiezo",1," Piezo"
+"DledAlarma",1,"Red LED"
+"DledSeguro",1,"Green LED"
+"R1",1,"220 kΩ Resistor"
+"GASsensorGas",1," Gas Sensor"
